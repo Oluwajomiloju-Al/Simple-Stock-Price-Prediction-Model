@@ -1,4 +1,4 @@
-# Stock Price Prediction Model
+# Stock Price Prediction Model:
 This project contains of linear regression and random forrest algorithms used to predict stock prices of the S&amp;P 500 based on two technical indicators: Simple Moving Average and Relative Strength Index.
 
 ## Overview
@@ -12,9 +12,7 @@ Using real stock data (open, high, low, volume), the model learns patterns and p
 - Built and compared two predictive models that evaluated performance using clear, and measurable metrics
 - Identified which model is more reliable for decision-making
 
-## Key Features I used 
-
-### 1. Basic Market Data
+### Basic Market Data
 
 - Open → Price at market start  
 - High → Highest price of the day  
@@ -22,7 +20,9 @@ Using real stock data (open, high, low, volume), the model learns patterns and p
 - Volume → Number of shares traded  
 These describe daily market behaviour.
 
-### 2. SMA (Simple Moving Average - 10 days)
+## Technical Indicators implemented were:
+
+### 1. SMA (Simple Moving Average - 10 days)
 What it does:
 - Averages the last 10 days of closing prices
 Why it matters:
@@ -31,13 +31,10 @@ Why it matters:
 Think of it as:
 Where is the stock generally heading?
 
-### 3. RSI (Relative Strength Index - 14 days)
+### 2. RSI (Relative Strength Index - 14 days)
 What it does: Measures whether a stock is overbought or oversold
 
-Range:
-- 0 → Very weak  
-- 100 → Very strong  
-
+Range: 0 (indicates weak) - 100(indicates very strong)
 Interpretation:
 - Above 70 → Overbought (may fall)  
 - Below 30 → Oversold (may rise)
